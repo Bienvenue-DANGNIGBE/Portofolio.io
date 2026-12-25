@@ -288,6 +288,51 @@ window.PORTFOLIO_DATA = {
             domain: "Python",
             pdf: "assets/certs/certificate_9.pdf",
             thumb: "assets/certs/cert_9.png"
+        },
+        {
+            id: "51525272",
+            title: "Introduction to Regression with statsmodels in Python",
+            issuer: "DataCamp",
+            credentialId: "#51,525,272",
+            date: "25 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_10.pdf",
+            thumb: "assets/certs/cert_10.png"
+        },
+        {
+            id: "51517354",
+            title: "Writing Functions in Python",
+            issuer: "DataCamp",
+            credentialId: "#51,517,354",
+            date: "24 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_11.pdf",
+            thumb: "assets/certs/cert_11.png"
+        },
+        {
+            id: "48051470",
+            title: "Cleaning Data in Python",
+            issuer: "DataCamp",
+            credentialId: "#48,051,470",
+            date: "23 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_12.pdf",
+            thumb: "assets/certs/cert_12.png"
+        },
+
+        {
+            id: "51529779",
+            title: "Supervised Learning with scikit-learn",
+            issuer: "DataCamp",
+            credentialId: "#51,529,779",
+            date: "25 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_13.pdf",
+            thumb: "assets/certs/cert_13.png"
         }
     ],
 
